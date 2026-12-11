@@ -32,7 +32,7 @@ I believe that to secure the cloud, you must first master the fundamentals: netw
 - ☁️ **[Cloud-Security-Homelab](#)**: Documenting my journey in setting up a secure cloud environment, configuring IAM least-privilege policies, and enabling foundational logging (e.g., AWS CloudTrail) with custom alerting.
 - 🔍 **[Splunk-SOC-Detection-Lab](#)**: A step-by-step guide to deploying a Splunk instance, forwarding enterprise logs, and writing custom SPL queries to detect simulated threats and anomalous behavior.
 - 🤖 **[Security-Automation-Scripts](#)**: A growing collection of Python and Bash scripts for log parsing, IP reputation checking, and basic cloud resource/IAM policy auditing.
-- 📓 **[Cybersecurity-Mastery-Notes](#)**: Comprehensive, structured Markdown notes and cheat sheets from my Cisco, Fortinet, and Cloud Security learning journeys.
+- 📓 **[Cybersecurity-Mastery-Notes](https://github.com/SHIKANDAIAN/cybersecurity-mastery-notes)**: Comprehensive, structured Markdown notes and cheat sheets from my Cisco, Fortinet, and Cloud Security learning journeys.
 
 ---
 
