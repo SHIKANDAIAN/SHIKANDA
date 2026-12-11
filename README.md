@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm Ian Shikanda!
 ### 🛡️ Aspiring DevSecOps & Cloud Security Engineer | SOC Foundations | Automation Enthusiast
 
-I am an Information Security professional with hands-on experience in security operations, IT infrastructure, and threat monitoring. My career trajectory is firmly focused on **DevSecOps and Cloud Security Engineering**—building secure, automated, and resilient cloud environments by integrating security into every stage of the development and deployment lifecycle.
+I am an Information Security professional with hands-on experience in security operations, IT infrastructure, and threat monitoring. My career trajectory is firmly focused on **DevSecOps and Cloud Security Engineering** building secure, automated, and resilient cloud environments by integrating security into every stage of the development and deployment lifecycle.
 
 I believe that to secure the cloud, you must first master the fundamentals: networks, endpoints, logging, and adversary tactics. I am actively bridging my SOC experience with modern DevSecOps tooling through structured home-lab projects and continuous learning.
 
