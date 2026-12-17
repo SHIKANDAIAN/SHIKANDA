@@ -42,8 +42,8 @@ I believe that to secure the cloud, you must first master the fundamentals: netw
 - 💼 **Information Security Attaché** @ *ICT Authority* – Supported SIEM monitoring, IDS/IPS alert review, log analysis, and enterprise patch management cycles.
 
 **Certifications & Badges:**
-- ✅ **Cisco Introduction to Cybersecurity**(6h) – *Cisco Networking Academy* | [View Badge](https://www.credly.com/badges/80d45764-bf56-47b8-9352-1d4c2caeba59/public_url) | *[View Notes](cisco-career-pathway/01-intro-to-cybersecurity.md)*
-- ✅ **02. The Cybersecurity Landscape** (3h) *Cisco Networking Academy* | *[View Notes](cisco-career-pathway/02-the-cybersecurity-landscape.md)*
+- ✅ **Cisco Introduction to Cybersecurity**(6h) – *Cisco Networking Academy* | [View Badge](https://www.credly.com/badges/80d45764-bf56-47b8-9352-1d4c2caeba59/public_url) | *[View Notes]((https://github.com/SHIKANDAIAN/cybersecurity-mastery-notes/blob/main/cisco-career-pathway/01-intro-to-cybersecurity.md))*
+- ✅ **02. The Cybersecurity Landscape** (3h) *Cisco Networking Academy* | *[View Notes](https://github.com/SHIKANDAIAN/cybersecurity-mastery-notes/blob/main/cisco-career-pathway/02-the-cybersecurity-landscape.md)*
 - 🔄 **In Progress:** Understanding Threats and Attacks,Cisco Network Defense, Endpoint Security, Splunk SOC Essentials, Ethical Hacking.
 
 **Workshops & Community:**
